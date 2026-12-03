@@ -1,0 +1,9 @@
+project: savantenvs/flatpak
+target: fuzz_summary_diff
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_summary_diff/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_summary_diff
+    libfuzzer: true
+    timeout: 10

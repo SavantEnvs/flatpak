@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Name=org.test.Hello
+Branch=stable
+Title=Hello
+Url=https://dl.example.org/repo/
+RuntimeRepo=https://dl.example.org/example.flatpakrepo
+IsRuntime=false
+GPGKey=mQENBFoHq9ABCAC2
+SuggestRemoteName=example

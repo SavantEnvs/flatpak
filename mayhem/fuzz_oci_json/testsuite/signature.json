@@ -1,0 +1,1 @@
+{"critical": {"type": "atomic container signature", "image": {"docker-manifest-digest": "sha256:d4f88c5395dab8abd04ee4c5b6a36a5499ae28936f79add01bae413495b439e6"}, "identity": {"docker-reference": "registry.example.com/org/hello:latest"}}, "optional": {"creator": "x", "timestamp": 1}}
