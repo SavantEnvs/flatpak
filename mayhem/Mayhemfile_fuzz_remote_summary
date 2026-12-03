@@ -1,0 +1,9 @@
+project: savantenvs/flatpak
+target: fuzz_remote_summary
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_remote_summary/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_remote_summary
+    libfuzzer: true
+    timeout: 10

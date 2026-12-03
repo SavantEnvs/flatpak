@@ -1,0 +1,5 @@
+# comment
+deny *
+allow app/org.test.*/x86_64/stable
+allow runtime/org.freedesktop.Platform.GL.*
+deny runtime/*.Locale/*/*

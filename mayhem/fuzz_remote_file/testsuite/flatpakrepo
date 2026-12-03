@@ -1,0 +1,11 @@
+[Flatpak Repo]
+Title=Test Repo
+Url=https://dl.example.org/repo/
+Homepage=https://example.org/
+Comment=One-line comment
+Description=Longer description
+Icon=https://example.org/icon.svg
+DefaultBranch=stable
+CollectionID=org.example.Repo
+GPGKey=mQENBFoHq9ABCAC2
+Filter=/etc/flatpak/filter
